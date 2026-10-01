@@ -1,5 +1,5 @@
 <script>
-	import { List, Paragraph, ServiceCTA } from '$lib';
+	import { Heading3, List, Paragraph, ServiceCTA } from '$lib';
 	import Illustraion from '$lib/assets/psychohygiena.png';
 </script>
 
@@ -42,6 +42,17 @@
 		/>
 	</div>
 </div>
+
+<Heading3>Rytmus terapeutické práce</Heading3>
+<Paragraph>
+	Na začátku spolupráce doporučuji setkávání 1× týdně, ve stálém čase, obvykle alespoň po dobu
+	prvních dvou měsíců. Tento pravidelný rytmus nám dává možnost se vzájemně poznat, vytvořit
+	bezpečný a stabilní prostor pro terapeutickou práci a společně se zorientovat v tématech, která do
+	terapie přinášíte. Jakmile je terapeutický proces více ukotvený, můžeme se společně domluvit na
+	setkávání 1× za 14 dní, rovněž ve stálém čase. Stálost a kontinuita setkávání podporují hlubší
+	terapeutickou práci a umožňují, aby na sebe jednotlivá setkání přirozeně navazovala a to, co se v
+	terapii otevírá, mohlo dále dozrávat i v čase mezi nimi.
+</Paragraph>
 
 <Paragraph>
 	Moje cílová skupina jsou dospělí lidé. Pracuji tedy s klienty, kteří již dosáhli plnoletosti.
