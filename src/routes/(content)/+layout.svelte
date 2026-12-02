@@ -4,10 +4,6 @@
 	import { contentStructuredData } from '$lib/seo';
 
 	const pageMetadata: Record<string, { heading: string; title: string }> = {
-		'act-terapie': {
-			heading: 'ACT terapie',
-			title: 'ACT terapie Ostrava | PSOVA'
-		},
 		cenik: {
 			heading: 'Ceník',
 			title: 'Ceník a podmínky spolupráce | PSOVA'

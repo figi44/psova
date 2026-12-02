@@ -81,10 +81,6 @@ const services: Record<string, { name: string; serviceType: string }> = {
 		name: 'Hlubinně orientovaná psychoterapie',
 		serviceType: 'Individuální hlubinně orientovaná psychoterapie pro dospělé'
 	},
-	'act-terapie': {
-		name: 'ACT terapie',
-		serviceType: 'Individuální terapie přijetí a odhodlání pro dospělé'
-	},
 	koucink: {
 		name: 'Koučink',
 		serviceType: 'Individuální koučink pro dospělé'

@@ -16,11 +16,6 @@
 			icon: 'depth'
 		},
 		{
-			title: 'ACT terapie',
-			linkHref: `act-terapie`,
-			icon: 'compass'
-		},
-		{
 			title: 'Koučink',
 			linkHref: `koucink`,
 			icon: 'growth'

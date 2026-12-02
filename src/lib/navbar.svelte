@@ -13,7 +13,6 @@
 	const serviceLinks = [
 		{ title: 'Psychologické poradenství', href: 'poradenstvi' },
 		{ title: 'Hlubinně orientovaná psychoterapie', href: 'hlubinna-psychoterapie' },
-		{ title: 'ACT terapie', href: 'act-terapie' },
 		{ title: 'Koučink', href: 'koucink' }
 	];
 	const servicePages = serviceLinks.map((service) => service.href);

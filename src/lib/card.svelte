@@ -27,16 +27,6 @@
 					stroke-linecap="round"
 				/>
 			</svg>
-		{:else if data.icon === 'compass'}
-			<svg viewBox="0 0 48 48" class="h-9 w-9 md:h-11 md:w-11" fill="none" aria-hidden="true">
-				<circle cx="24" cy="24" r="15" stroke="currentColor" stroke-width="2.2" />
-				<path
-					d="m29.5 18.5-3.2 7.8-7.8 3.2 3.2-7.8 7.8-3.2Z"
-					stroke="currentColor"
-					stroke-width="2.2"
-					stroke-linejoin="round"
-				/>
-			</svg>
 		{:else if data.icon === 'depth'}
 			<svg viewBox="0 0 48 48" class="h-9 w-9 md:h-11 md:w-11" fill="none" aria-hidden="true">
 				<path
