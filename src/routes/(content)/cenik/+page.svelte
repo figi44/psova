@@ -256,7 +256,7 @@
 	</Accordion>
 	<Accordion title="Jak zajišťujete kvalitu poskytovaných služeb?">
 		Stále se vzdělávám formou výcviků, kurzů a workshopů. Pracuji pod pravidelnou supervizí
-		(individuální i skupinovou). Jsem v sebezkušenostní analýze.
+		(individuální i skupinovou) a odborným dohledem. Jsem v sebezkušenostní analýze.
 	</Accordion>
 	<Accordion title="Dáte mi razítko na propustku z práce?">
 		Ano, dám. Ale musíte si ji přinést.
