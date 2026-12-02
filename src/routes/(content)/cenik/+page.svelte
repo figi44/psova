@@ -12,19 +12,9 @@
 			price: '1 000 Kč'
 		},
 		{
-			name: 'Psychologické poradenství, terapie, psychohygiena',
-			length: '75 minut',
-			price: '1 500 Kč'
-		},
-		{
 			name: 'Koučink standard',
 			length: '60 minut',
 			price: '1 200 Kč'
-		},
-		{
-			name: 'Koučink prodloužený',
-			length: '80 minut',
-			price: '1 600 Kč'
 		},
 		{
 			name: 'Zpráva z konzultací na žádost klienta',

@@ -26,7 +26,7 @@ const business = {
 	logo: `${siteUrl}/android-chrome-512x512.png`,
 	telephone: '+420731011138',
 	email: 'sznapkova@psova.cz',
-	priceRange: '1 000–1 600 Kč',
+	priceRange: '1 000–1 200 Kč',
 	address: {
 		'@type': 'PostalAddress',
 		streetAddress: 'Na Hradbách 2632/18',
