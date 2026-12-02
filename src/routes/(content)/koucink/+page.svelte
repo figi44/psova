@@ -53,4 +53,4 @@
 <Paragraph>
 	Moje cílová skupina jsou dospělí lidé. Pracuji tedy s klienty, kteří již dosáhli plnoletosti.
 </Paragraph>
-<ServiceCTA duration="60 minut" price="1 200 Kč" />
+<ServiceCTA duration="60 minut" price="1 200 Kč" newPrice="1 320 Kč" />

@@ -80,4 +80,4 @@
 	</Paragraph>
 </aside>
 
-<ServiceCTA duration="50 minut" price="1 000 Kč" />
+<ServiceCTA duration="50 minut" price="1 000 Kč" newPrice="1 100 Kč" />

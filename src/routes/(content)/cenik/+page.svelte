@@ -9,17 +9,20 @@
 		{
 			name: 'Psychologické poradenství, terapie, psychohygiena',
 			length: '50 minut',
-			price: '1 000 Kč'
+			price: '1 000 Kč',
+			newPrice: '1 100 Kč'
 		},
 		{
 			name: 'Koučink standard',
 			length: '60 minut',
-			price: '1 200 Kč'
+			price: '1 200 Kč',
+			newPrice: '1 320 Kč'
 		},
 		{
 			name: 'Zpráva z konzultací na žádost klienta',
 			length: 'zhotovení do 7 dní',
-			price: '800 Kč'
+			price: '800 Kč',
+			newPrice: '880 Kč'
 		}
 	];
 </script>
@@ -30,7 +33,12 @@
 			<h2 class="font-bold leading-tight">{service.name}</h2>
 			<div class="mt-4 flex items-end justify-between gap-4">
 				<p class="text-sm text-xdarkgray">{service.length}</p>
-				<p class="text-lg font-bold">{service.price}</p>
+				<div class="text-right">
+					<p class="text-lg font-bold">{service.price}</p>
+					<p class="text-sm text-xdarkgray">
+						nová cena<sup>*</sup> <span class="font-bold text-black">{service.newPrice}</span>
+					</p>
+				</div>
 			</div>
 		</div>
 	{/each}
@@ -44,7 +52,8 @@
 			<tr class="border-b border-xlavender/40">
 				<th class="px-5 py-4">Služba</th>
 				<th class="px-5 py-4">Délka sezení</th>
-				<th class="px-5 py-4 text-right">Cena</th>
+				<th class="px-5 py-4 text-right">Aktuální cena</th>
+				<th class="px-5 py-4 text-right">Nová cena<sup>*</sup></th>
 			</tr>
 		</thead>
 		<tbody>
@@ -53,11 +62,16 @@
 					<td class="p-5">{service.name}</td>
 					<td class="p-5">{service.length}</td>
 					<td class="p-5 text-right font-bold">{service.price}</td>
+					<td class="p-5 text-right font-bold">{service.newPrice}</td>
 				</tr>
 			{/each}
 		</tbody>
 	</table>
 </div>
+
+<p class="mt-4 text-sm text-xdarkgray">
+	<sup>*</sup> Nová cena platí pro nové klienty od 1. 1. 2027, pro stávající klienty od 1. 3. 2027.
+</p>
 
 <div
 	class="mt-8 flex flex-col items-start gap-3 rounded-[24px] bg-xlavender/10 p-6 sm:flex-row sm:items-center sm:justify-between"
