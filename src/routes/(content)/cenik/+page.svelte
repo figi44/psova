@@ -141,12 +141,10 @@
 
 <Heading3>První setkání a terapeutický rámec</Heading3>
 <Paragraph>
-	Během úvodní konzultace se vzájemně seznámíme a představím vám svůj způsob práce. Společně se
+	Během prvního setkání se vzájemně seznámíme a představím vám svůj způsob práce. Společně se
 	podíváme na to, s čím přicházíte, co od spolupráce očekáváte a jaká forma práce by pro vás mohla
 	být vhodná. Součástí prvního setkání je také domluva terapeutického rámce a nezbytná
-	administrativa (<Anchor href={gdprImage} external
-		>Souhlas se zpracováním osobních údajů - GDPR</Anchor
-	> a <Anchor href={dohodaImage} external>Dohoda o podmínkách spolupráce</Anchor>).
+	administrativa.
 </Paragraph>
 
 <Heading3>Frekvence a délka spolupráce</Heading3>
