@@ -25,9 +25,9 @@
 
 <Paragraph>
 	Vystudovala jsem jednooborovou psychologii se zaměřením na klinickou psychologii a psychologii
-	osobnosti. Pracuji jako psycholožka, koučka a psychoterapeutka. Aktuálně jsem frekventantkou psychoterapeutického výcviku
-	v hlubinně-orientované psychoterapii. Pracuji pod pravidelnou
-	supervizí (individuální i skupinovou) a odborným dohledem. Jsem v sebezkušenostní analýze. 
+	osobnosti. Pracuji jako psycholožka, koučka a psychoterapeutka. Aktuálně jsem frekventantkou
+	psychoterapeutického výcviku v hlubinně-orientované psychoterapii. Pracuji pod pravidelnou
+	supervizí (individuální i skupinovou) a odborným dohledem. Jsem v sebezkušenostní analýze.
 </Paragraph>
 
 <Paragraph>
@@ -36,7 +36,8 @@
 	naslouchám přírodě, jak mě zve k pobytu v ní. Praktikuji jógu, medituji.
 </Paragraph>
 <Paragraph>
-	Věnuji se dobrovolnickým aktivitám v oblasti péče o duševní zdraví. Aktivně se připravuji pro klinickou práci ve zdravotnictví.
+	Věnuji se dobrovolnickým aktivitám v oblasti péče o duševní zdraví. Aktivně se připravuji pro
+	klinickou práci ve zdravotnictví.
 </Paragraph>
 <Heading3>
 	<div class="flex items-center gap-2">
