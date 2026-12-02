@@ -1,9 +1,7 @@
 <script lang="ts">
 	import { Accordion, Anchor, CTAButton, Heading3, Paragraph } from '$lib';
 	import BenefitPlusLogo from '$lib/assets/benefit-plus-logo.png';
-	import dohodaImage from '$lib/assets/dohoda.pdf';
 	import EbenefityLogo from '$lib/assets/ebenefity-logo.png';
-	import gdprImage from '$lib/assets/gdpr.pdf';
 
 	const services = [
 		{
