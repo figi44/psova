@@ -200,8 +200,8 @@
 			Jak se ke mně dostanete?
 		</h2>
 		<p>
-			Poradna sídlí v pátém patře budovy Business Center. Po vstupu zamiřte vpravo k výtahu, vyjeďte
-			do pátého patra a vydejte se chodbou vpravo. Dveře poradny jsou označeny.
+			Poradna sídlí v sedmém patře budovy Business Center. Po vstupu zamiřte vpravo k výtahu,
+			vyjeďte do sedmého patra a vydejte se chodbou vpravo. Dveře poradny jsou označeny.
 		</p>
 		<p class="mt-2">U vstupu do budovy se nachází recepce, kde Vás ke mně rádi nasměrují.</p>
 		<p class="mt-2">Budova nedisponuje bezbariérovým přístupem.</p>
