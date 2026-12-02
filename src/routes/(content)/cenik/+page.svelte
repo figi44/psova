@@ -149,12 +149,18 @@
 
 <Heading3>Frekvence a délka spolupráce</Heading3>
 <Paragraph>
-	Frekvenci setkávání domlouváme individuálně podle vašich potřeb a témat - naše spolupráce může mít
-	formu jednorázové konzultace i dlouhodobého provázení. Nejste vázáni konkrétním počtem sezení a
-	spolupráci lze kdykoliv ukončit, ovšem s vědomím, že pro efektivní proces je důležitá jeho
-	kontinuita. V případě ukončení proto doporučuji věnovat poslední setkání společnému závěrečnému
-	shrnutí a uzavření naší práce.</Paragraph
->
+	V průběhu naší spolupráce se setkáváme zpravidla 1× týdně, ve stálém čase. Pravidelný kontakt,
+	zejména v prvních týdnech, vytváří prostor pro vzájemné poznání, navázání terapeutického vztahu a
+	postupné porozumění tomu, s čím do terapie přicházíte.
+</Paragraph>
+<Paragraph>
+	Pravidelnost a kontinuita jsou pro hlubinně orientovanou psychoterapii důležité, protože umožňují,
+	aby na sebe jednotlivá setkání navazovala a terapeutický proces se mohl postupně prohlubovat.
+</Paragraph>
+<Paragraph>
+	Délka spolupráce není předem stanovena. Také ukončení terapie je součástí terapeutického procesu,
+	proto věnujeme závěrečné setkání společnému ohlédnutí a uzavření naší práce.
+</Paragraph>
 
 <Heading3>Platební podmínky</Heading3>
 <Paragraph>Jako neplátce DPH uvádím ceny konečné.</Paragraph>
