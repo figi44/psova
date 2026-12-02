@@ -56,7 +56,6 @@
 			<li>nácvik mindfulness technik a meditace</li>
 			<li>řízená relaxace, aktivní imaginace a řízená vizualizace</li>
 			<li>funkční životospráva</li>
-			<li>konzultace pro studenty: psychohygiena v pozici psychologa</li>
 		</List>
 	</div>
 </div>
