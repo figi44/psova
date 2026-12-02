@@ -16,13 +16,13 @@
 			name: 'Koučink standard',
 			length: '60 minut',
 			price: '1 200 Kč',
-			newPrice: '1 320 Kč'
+			newPrice: '1 400 Kč'
 		},
 		{
 			name: 'Zpráva z konzultací na žádost klienta',
 			length: 'zhotovení do 7 dní',
 			price: '800 Kč',
-			newPrice: '880 Kč'
+			newPrice: '900 Kč'
 		}
 	];
 </script>
