@@ -1,7 +1,6 @@
 <script lang="ts">
 	import { Accordion, Anchor, CTAButton, Heading3, Paragraph } from '$lib';
 	import BenefitPlusLogo from '$lib/assets/benefit-plus-logo.png';
-	import EbenefityLogo from '$lib/assets/ebenefity-logo.png';
 
 	const services = [
 		{
@@ -173,9 +172,9 @@
 		platba přímo na místě (hotově nebo přes QR kód).
 	</li>
 	<li>
-		<span class="font-bold">Benefity:</span> Přijímám karty Benefit+ a eBenefity. Platbu lze provést
-		on-line objednávkou předem, nebo prostřednictvím on-line platebního systému přímo v poradně. U úvodní
-		konzultace preferuji úhradu předem.
+		<span class="font-bold">Benefity:</span> Přijímám karty Benefit+. Platbu lze provést on-line objednávkou
+		předem, nebo prostřednictvím on-line platebního systému přímo v poradně. U úvodní konzultace preferuji
+		úhradu předem.
 	</li>
 </ul>
 
@@ -186,15 +185,6 @@
 		alt="Benefit+ logo"
 		width="2492"
 		height="737"
-		loading="lazy"
-		decoding="async"
-	/>
-	<img
-		class="bg-slate-700 h-8 object-contain max-w-min"
-		src={EbenefityLogo}
-		alt="eBenefity logo"
-		width="219"
-		height="48"
 		loading="lazy"
 		decoding="async"
 	/>
