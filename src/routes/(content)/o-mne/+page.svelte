@@ -138,7 +138,7 @@
 			<td class="align-top font-bold">09/2025-nyní</td>
 			<td
 				>Frekventantka výcviku v analytické psychoterapii vedený <Anchor
-					href="https://www.csap-cz.eu/o-csap"
+					href="https://www.csap-cz.eu/terapeuti"
 					external>ČSAP</Anchor
 				></td
 			>

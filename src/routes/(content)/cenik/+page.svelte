@@ -4,7 +4,7 @@
 
 	const services = [
 		{
-			name: 'Psychologické poradenství, terapie, psychohygiena',
+			name: 'Psychologické poradenství a psychoterapie',
 			length: '50 minut',
 			price: '1 000 Kč',
 			newPrice: '1 100 Kč'
